@@ -1,0 +1,24 @@
+{
+  "overview": "A fully responsive, professional website for Govt. Model Sr. Sec. School, Sector 27C, Chandigarh. Features a secure admin panel, trilingual support (English, Hindi, Punjabi), and complete management of all school content including news, events, gallery, homework, staff, e-magazine, alumni registration, and more.",
+  "features": [
+    "Trilingual support — English, Hindi, Punjabi with full content switching",
+    "Admin panel with EN/HI/PA language tabs for all content",
+    "News, events, gallery, homework, and staff management",
+    "E-Magazine with multi-volume support and Read Online/Download options",
+    "Alumni registration with admin panel viewing",
+    "Notice modal, Quick Links, Fee Structure, E-Library (Gyan)",
+    "Image protection, visitor counter, social media links"
+  ],
+  "category": "education",
+  "tags": [
+    "school",
+    "government",
+    "education",
+    "multilingual",
+    "hindi",
+    "punjabi",
+    "admin-panel",
+    "chandigarh"
+  ],
+  "last_updated": "2026-04-16T01:14:40.599Z"
+}

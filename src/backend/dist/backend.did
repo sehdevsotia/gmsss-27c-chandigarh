@@ -1,0 +1,449 @@
+type Timestamp = text;
+type StaffMember = 
+ record {
+   designationEn: text;
+   designationHi: text;
+   designationPa: text;
+   id: Id;
+   nameEn: text;
+   nameHi: text;
+   namePa: text;
+   order: nat;
+   photoUrl: text;
+   subjectEn: text;
+   subjectHi: text;
+   subjectPa: text;
+ };
+type SocialMediaLink = 
+ record {
+   displayName: text;
+   platform: text;
+   url: text;
+ };
+type SchoolInfo = 
+ record {
+   aboutText: text;
+   achievementsEn: text;
+   achievementsHi: text;
+   achievementsPa: text;
+   address: text;
+   email: text;
+   missionEn: text;
+   missionHi: text;
+   missionPa: text;
+   name: text;
+   phone: text;
+   taglineEn: text;
+   taglineHi: text;
+   taglinePa: text;
+   visionEn: text;
+   visionHi: text;
+   visionPa: text;
+ };
+type SafetyDocument = 
+ record {
+   enabled: bool;
+   id: nat;
+   order: nat;
+   titleEn: text;
+   titleHi: text;
+   titlePa: text;
+   url: text;
+   year: opt text;
+ };
+type QuickLinkOrder = 
+ record {
+   enabled: bool;
+   id: text;
+   order: nat;
+   tabLabel: text;
+ };
+type PrincipalMessage = 
+ record {
+   designationEn: text;
+   designationHi: text;
+   designationPa: text;
+   messageEn: text;
+   messageHi: text;
+   messagePa: text;
+   nameEn: text;
+   nameHi: text;
+   namePa: text;
+   photoUrl: text;
+ };
+type NssInfo = 
+ record {
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   photo1Url: text;
+   photo2Url: text;
+ };
+type NoticeShared = 
+ record {
+   canvasSize: text;
+   contentEn: text;
+   contentHi: text;
+   contentPa: text;
+   createdAt: text;
+   fontColor: text;
+   fontFamily: text;
+   fontSize: text;
+   id: nat;
+   imageUrl: opt text;
+   isBold: bool;
+   isEnabled: bool;
+   isItalic: bool;
+   isUnderline: bool;
+   textAlign: text;
+   titleEn: text;
+   titleHi: text;
+   titlePa: text;
+   updatedAt: text;
+ };
+type NewsItem = 
+ record {
+   date: Timestamp;
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   id: Id;
+   isPublished: bool;
+   titleEn: text;
+   titleHi: text;
+   titlePa: text;
+ };
+type MiscellaneousInfo = 
+ record {
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   links: vec MiscLink;
+ };
+type MiscLink = 
+ record {
+   linkLabel: text;
+   url: text;
+ };
+type MagazineVolume = 
+ record {
+   enabled: bool;
+   id: nat;
+   titleEn: text;
+   titleHi: text;
+   titlePa: text;
+   url: text;
+ };
+type Id = nat;
+type HomeworkItem = 
+ record {
+   className: text;
+   dateAssigned: Timestamp;
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   dueDate: Timestamp;
+   id: Id;
+   subjectEn: text;
+   subjectHi: text;
+   subjectPa: text;
+   titleEn: text;
+   titleHi: text;
+   titlePa: text;
+ };
+type Highlight = 
+ record {
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   icon: text;
+   id: text;
+   order: nat;
+   titleEn: text;
+   titleHi: text;
+   titlePa: text;
+   valueEn: text;
+   valueHi: text;
+   valuePa: text;
+ };
+type GuideInfo = 
+ record {
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   photo1Url: text;
+   photo2Url: text;
+ };
+type GalleryPhoto = 
+ record {
+   albumId: Id;
+   captionEn: text;
+   captionHi: text;
+   captionPa: text;
+   id: Id;
+   imageUrl: text;
+ };
+type GalleryAlbum = 
+ record {
+   coverImageUrl: text;
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   id: Id;
+   nameEn: text;
+   nameHi: text;
+   namePa: text;
+ };
+type FeeEntry = 
+ record {
+   amount: nat;
+   category: text;
+   class: text;
+   enabled: bool;
+   id: nat;
+ };
+type Event = 
+ record {
+   date: Timestamp;
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   id: Id;
+   imageUrl: opt text;
+   status: text;
+   titleEn: text;
+   titleHi: text;
+   titlePa: text;
+ };
+type EnrolmentEntry = 
+ record {
+   boys: nat;
+   className: text;
+   girls: nat;
+   id: nat;
+   order: nat;
+   section: text;
+   total: nat;
+ };
+type ELibraryResource = 
+ record {
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   enabled: bool;
+   id: nat;
+   nameEn: text;
+   nameHi: text;
+   namePa: text;
+   url: text;
+ };
+type DisclosureDoc = 
+ record {
+   docLabelEn: text;
+   docLabelHi: text;
+   docLabelPa: text;
+   id: nat;
+   order: nat;
+   pdfUrl: text;
+ };
+type ClusterSchool = 
+ record {
+   contactNo: text;
+   id: nat;
+   order: nat;
+   principalName: text;
+   schoolName: text;
+ };
+type Club = 
+ record {
+   descriptionEn: text;
+   descriptionHi: text;
+   descriptionPa: text;
+   id: nat;
+   nameEn: text;
+   nameHi: text;
+   namePa: text;
+   order: nat;
+   photo1Url: text;
+   photo2Url: text;
+ };
+type CbseLink = 
+ record {
+   description: text;
+   id: Id;
+   order: nat;
+   title: text;
+   url: text;
+ };
+type AlumniRecord = 
+ record {
+   email: text;
+   id: nat;
+   mobile: text;
+   name: text;
+   presentAddress: text;
+   registeredAt: int;
+   yearOfStudy: text;
+ };
+service : {
+  addAlbum: (nameEn: text, nameHi: text, namePa: text, descriptionEn: 
+   text, descriptionHi: text, descriptionPa: text, coverImageUrl: text) ->
+   (GalleryAlbum);
+  addCbseLink: (link: CbseLink) -> (CbseLink);
+  addClub: (nameEn: text, nameHi: text, namePa: text, descriptionEn: 
+   text, descriptionHi: text, descriptionPa: text, photo1Url: text,
+   photo2Url: text, order: nat) -> (Club);
+  addClusterSchool: (school: ClusterSchool) -> (ClusterSchool);
+  addELibraryResource: (nameEn: text, nameHi: text, namePa: text, url: 
+   text, descriptionEn: text, descriptionHi: text, descriptionPa: text) ->
+   (ELibraryResource);
+  addEvent: (titleEn: text, titleHi: text, titlePa: text, descriptionEn:
+   text, descriptionHi: text, descriptionPa: text, date: text, status: 
+   text, imageUrl: opt text) -> (Event);
+  addHighlight: (id: text, icon: text, titleEn: text, titleHi: text, titlePa:
+   text, valueEn: text, valueHi: text, valuePa: text, descriptionEn: 
+   text, descriptionHi: text, descriptionPa: text, order: nat) -> (Highlight);
+  addHomeworkItem: (className: text, subjectEn: text, subjectHi: text,
+   subjectPa: text, titleEn: text, titleHi: text, titlePa: text,
+   descriptionEn: text, descriptionHi: text, descriptionPa: text,
+   dateAssigned: text, dueDate: text) -> (HomeworkItem);
+  addMagazineVolume: (titleEn: text, titleHi: text, titlePa: text, url:
+   text) -> (MagazineVolume);
+  addNewsItem: (titleEn: text, titleHi: text, titlePa: text, descriptionEn:
+   text, descriptionHi: text, descriptionPa: text, date: text, isPublished:
+   bool) -> (NewsItem);
+  addPhoto: (albumId: nat, imageUrl: text, captionEn: text, captionHi: 
+   text, captionPa: text) -> (GalleryPhoto);
+  addSafetyDoc: (titleEn: text, titleHi: text, titlePa: text, url: text,
+   enabled: bool, order: nat, year: text) -> (SafetyDocument);
+  addStaffMember: (nameEn: text, nameHi: text, namePa: text, designationEn:
+   text, designationHi: text, designationPa: text, subjectEn: text,
+   subjectHi: text, subjectPa: text, photoUrl: text, order: nat) ->
+   (StaffMember);
+  changeAdminPassword: (currentPassword: text, newUsername: text,
+   newPassword: text) -> (bool);
+  deleteAlbum: (id: nat) -> (bool);
+  deleteAlumniRecord: (id: nat) -> (bool);
+  deleteCbseLink: (id: nat) -> (bool);
+  deleteClub: (id: nat) -> (bool);
+  deleteClusterSchool: (id: nat) -> (bool);
+  deleteELibraryResource: (id: nat) -> (bool);
+  deleteEvent: (id: nat) -> (bool);
+  deleteHighlight: (id: text) -> (bool);
+  deleteHomeworkItem: (id: nat) -> (bool);
+  deleteMagazineVolume: (id: nat) -> (bool);
+  deleteNewsItem: (id: nat) -> (bool);
+  deletePhoto: (id: nat) -> (bool);
+  deleteSafetyDoc: (id: nat) -> (bool);
+  deleteStaffMember: (id: nat) -> (bool);
+  getAlbum: (id: nat) -> (opt GalleryAlbum) query;
+  getAlumniCount: () -> (nat) query;
+  getCbseLink: (id: nat) -> (opt CbseLink) query;
+  getELibraryPortal: () -> (record {
+                              name: text;
+                              url: text;
+                            }) query;
+  getEvent: (id: nat) -> (opt Event) query;
+  getGuideInfo: () -> (GuideInfo) query;
+  getHighlights: () -> (vec Highlight) query;
+  getHomeworkItem: (id: nat) -> (opt HomeworkItem) query;
+  getMiscellaneous: () -> (MiscellaneousInfo) query;
+  getNewsItem: (id: nat) -> (opt NewsItem) query;
+  getNotice: () -> (NoticeShared) query;
+  getNssInfo: () -> (NssInfo) query;
+  getPhoto: (id: nat) -> (opt GalleryPhoto) query;
+  getPrincipalMessage: () -> (PrincipalMessage) query;
+  getQuickLinkOrders: () -> (vec QuickLinkOrder) query;
+  getSchoolInfo: () -> (SchoolInfo) query;
+  getSocialMediaLinks: () -> (vec SocialMediaLink) query;
+  getStaffMember: (id: nat) -> (opt StaffMember) query;
+  getVisitorCount: () -> (nat) query;
+  incrementAndGetVisitors: () -> (nat);
+  listAlbums: () -> (vec GalleryAlbum) query;
+  listAlumni: () -> (vec AlumniRecord) query;
+  listCbseLinks: () -> (vec CbseLink) query;
+  listClubs: () -> (vec Club) query;
+  listClusterSchools: () -> (vec ClusterSchool) query;
+  listDisclosureDocs: () -> (vec DisclosureDoc) query;
+  listELibraryResources: () -> (vec ELibraryResource) query;
+  listEnrolment: () -> (vec EnrolmentEntry) query;
+  listEvents: () -> (vec Event) query;
+  listFeeEntries: () -> (vec FeeEntry) query;
+  listHomework: () -> (vec HomeworkItem) query;
+  listHomeworkByClass: (className: text) -> (vec HomeworkItem) query;
+  listMagazineVolumes: () -> (vec MagazineVolume) query;
+  listNews: () -> (vec NewsItem) query;
+  listPhotos: () -> (vec GalleryPhoto) query;
+  listPhotosByAlbum: (albumId: nat) -> (vec GalleryPhoto) query;
+  listSafetyDocs: () -> (vec SafetyDocument) query;
+  listStaff: () -> (vec StaffMember) query;
+  registerAlumni: (name: text, mobile: text, yearOfStudy: text,
+   presentAddress: text, email: text) -> (AlumniRecord);
+  reorderHighlights: (orders: vec record {
+                                    text;
+                                    nat;
+                                  }) -> ();
+  setNoticeEnabled: (enabled: bool) -> (NoticeShared);
+  setQuickLinkEnabled: (id: text, enabled: bool) -> (bool);
+  updateAlbum: (id: nat, nameEn: text, nameHi: text, namePa: text,
+   descriptionEn: text, descriptionHi: text, descriptionPa: text,
+   coverImageUrl: text) -> (bool);
+  updateCbseLink: (link: CbseLink) -> (bool);
+  updateClub: (id: nat, nameEn: text, nameHi: text, namePa: text,
+   descriptionEn: text, descriptionHi: text, descriptionPa: text, photo1Url:
+   text, photo2Url: text, order: nat) -> (bool);
+  updateClusterSchool: (school: ClusterSchool) -> (bool);
+  updateDisclosureDoc: (id: nat, docLabelEn: text, docLabelHi: text,
+   docLabelPa: text, pdfUrl: text) -> (bool);
+  updateELibraryPortal: (name: text, url: text) -> (bool);
+  updateELibraryResource: (id: nat, nameEn: text, nameHi: text, namePa: 
+   text, url: text, descriptionEn: text, descriptionHi: text, descriptionPa:
+   text, enabled: bool) -> (bool);
+  updateEnrolmentEntry: (id: nat, className: text, section: text, boys: 
+   nat, girls: nat, total: nat) -> (bool);
+  updateEvent: (id: nat, titleEn: text, titleHi: text, titlePa: text,
+   descriptionEn: text, descriptionHi: text, descriptionPa: text, date: 
+   text, status: text, imageUrl: opt text) -> (bool);
+  updateFeeEntry: (id: nat, amount: nat, enabled: bool) -> (bool);
+  updateGuideInfo: (descriptionEn: text, descriptionHi: text, descriptionPa:
+   text, photo1Url: text, photo2Url: text) -> ();
+  updateHighlight: (id: text, icon: text, titleEn: text, titleHi: text,
+   titlePa: text, valueEn: text, valueHi: text, valuePa: text, descriptionEn:
+   text, descriptionHi: text, descriptionPa: text, order: nat) -> (bool);
+  updateHomeworkItem: (id: nat, className: text, subjectEn: text, subjectHi:
+   text, subjectPa: text, titleEn: text, titleHi: text, titlePa: text,
+   descriptionEn: text, descriptionHi: text, descriptionPa: text,
+   dateAssigned: text, dueDate: text) -> (bool);
+  updateMagazineVolume: (id: nat, titleEn: text, titleHi: text, titlePa:
+   text, url: text, enabled: bool) -> (bool);
+  updateMiscellaneous: (descriptionEn: text, descriptionHi: text,
+   descriptionPa: text, links: vec MiscLink) -> ();
+  updateNewsItem: (id: nat, titleEn: text, titleHi: text, titlePa: text,
+   descriptionEn: text, descriptionHi: text, descriptionPa: text, date: 
+   text, isPublished: bool) -> (bool);
+  updateNotice: (titleEn: text, titleHi: text, titlePa: text, contentEn:
+   text, contentHi: text, contentPa: text, fontSize: text, fontColor: 
+   text, isBold: bool, isItalic: bool, isUnderline: bool, imageUrl: opt text,
+   canvasSize: text, fontFamily: text, textAlign: text) -> (NoticeShared);
+  updateNssInfo: (descriptionEn: text, descriptionHi: text, descriptionPa:
+   text, photo1Url: text, photo2Url: text) -> ();
+  updatePhoto: (id: nat, albumId: nat, imageUrl: text, captionEn: text,
+   captionHi: text, captionPa: text) -> (bool);
+  updatePrincipalMessage: (nameEn: text, nameHi: text, namePa: text,
+   designationEn: text, designationHi: text, designationPa: text, messageEn:
+   text, messageHi: text, messagePa: text, photoUrl: text) -> ();
+  updateQuickLinkOrder: (id: text, order: nat) -> (bool);
+  updateSafetyDoc: (id: nat, titleEn: text, titleHi: text, titlePa: text,
+   url: text, enabled: bool, order: nat, year: text) -> (bool);
+  updateSchoolInfo: (name: text, taglineEn: text, taglineHi: text, taglinePa:
+   text, address: text, phone: text, email: text, aboutText: text, visionEn:
+   text, visionHi: text, visionPa: text, missionEn: text, missionHi: 
+   text, missionPa: text, achievementsEn: text, achievementsHi: text,
+   achievementsPa: text) -> ();
+  updateSocialMediaLinks: (links: vec SocialMediaLink) -> ();
+  updateStaffMember: (id: nat, nameEn: text, nameHi: text, namePa: text,
+   designationEn: text, designationHi: text, designationPa: text, subjectEn:
+   text, subjectHi: text, subjectPa: text, photoUrl: text, order: nat) ->
+   (bool);
+  verifyAdmin: (username: text, password: text) -> (bool) query;
+}

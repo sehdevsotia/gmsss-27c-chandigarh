@@ -1,0 +1,814 @@
+// Version: 3.0.0
+type AlumniRecord__714332944 = AlumniRecord__749940963;
+type AlumniRecord__749940963 =
+  {
+    email : Text;
+    id : Nat;
+    mobile : Text;
+    name : Text;
+    presentAddress : Text;
+    registeredAt : Int;
+    yearOfStudy : Text
+  };
+type CbseLink__128499309 = CbseLink__191267969;
+type CbseLink__191267969 =
+  {
+    description : Text;
+    id : Id__389469852;
+    order : Nat;
+    title : Text;
+    url : Text
+  };
+type Club__520126287 = Club__731087303;
+type Club__731087303 =
+  {
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    id : Nat;
+    nameEn : Text;
+    nameHi : Text;
+    namePa : Text;
+    order : Nat;
+    photo1Url : Text;
+    photo2Url : Text
+  };
+type ClusterSchool__1068076193 =
+  {
+    contactNo : Text;
+    id : Nat;
+    order : Nat;
+    principalName : Text;
+    schoolName : Text
+  };
+type ClusterSchool__855558357 = ClusterSchool__1068076193;
+type Credentials__937896177 = {var password : Text; var username : Text};
+type DisclosureDoc__264709773 = DisclosureDoc__359179004;
+type DisclosureDoc__359179004 =
+  {
+    docLabelEn : Text;
+    docLabelHi : Text;
+    docLabelPa : Text;
+    id : Nat;
+    order : Nat;
+    pdfUrl : Text
+  };
+type ELibraryPortal__912149022 = {var name : Text; var url : Text};
+type ELibraryPortal__91442179 = ELibraryPortal__912149022;
+type ELibraryResource__253605868 =
+  {
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    enabled : Bool;
+    id : Nat;
+    nameEn : Text;
+    nameHi : Text;
+    namePa : Text;
+    url : Text
+  };
+type ELibraryResource__691184855 = ELibraryResource__253605868;
+type EnrolmentEntry__352322046 = EnrolmentEntry__622019286;
+type EnrolmentEntry__622019286 =
+  {
+    boys : Nat;
+    className : Text;
+    girls : Nat;
+    id : Nat;
+    order : Nat;
+    section : Text;
+    total : Nat
+  };
+type Event__117699331 = Event__543096582;
+type Event__543096582 =
+  {
+    date : Timestamp__301639476;
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    id : Id__389469852;
+    imageUrl : ?Text;
+    status : Text;
+    titleEn : Text;
+    titleHi : Text;
+    titlePa : Text
+  };
+type FeeEntry__496345930 =
+  {amount : Nat; category : Text; class_ : Text; enabled : Bool; id : Nat};
+type FeeEntry__949710493 = FeeEntry__496345930;
+type GalleryAlbum__459568840 = GalleryAlbum__848087702;
+type GalleryAlbum__848087702 =
+  {
+    coverImageUrl : Text;
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    id : Id__389469852;
+    nameEn : Text;
+    nameHi : Text;
+    namePa : Text
+  };
+type GalleryPhoto__1038186183 =
+  {
+    albumId : Id__389469852;
+    captionEn : Text;
+    captionHi : Text;
+    captionPa : Text;
+    id : Id__389469852;
+    imageUrl : Text
+  };
+type GalleryPhoto__613292601 = GalleryPhoto__1038186183;
+type GuideInfo__674382046 =
+  {
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    photo1Url : Text;
+    photo2Url : Text
+  };
+type GuideInfo__712411059 = GuideInfo__674382046;
+type Highlight__232205045 = Highlight__586018066;
+type Highlight__586018066 =
+  {
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    icon : Text;
+    id : Text;
+    order : Nat;
+    titleEn : Text;
+    titleHi : Text;
+    titlePa : Text;
+    valueEn : Text;
+    valueHi : Text;
+    valuePa : Text
+  };
+type HomeworkItem__421501242 =
+  {
+    className : Text;
+    dateAssigned : Timestamp__301639476;
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    dueDate : Timestamp__301639476;
+    id : Id__389469852;
+    subjectEn : Text;
+    subjectHi : Text;
+    subjectPa : Text;
+    titleEn : Text;
+    titleHi : Text;
+    titlePa : Text
+  };
+type HomeworkItem__486595165 = HomeworkItem__421501242;
+type Id__389469852 = Nat;
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type MagazineVolume__481008050 = MagazineVolume__493649364;
+type MagazineVolume__493649364 =
+  {
+    enabled : Bool;
+    id : Nat;
+    titleEn : Text;
+    titleHi : Text;
+    titlePa : Text;
+    url : Text
+  };
+type MiscLink__344044845 = {linkLabel : Text; url : Text};
+type MiscellaneousInfo__246561210 =
+  {
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    links : [MiscLink__344044845]
+  };
+type MiscellaneousInfo__946827290 = MiscellaneousInfo__246561210;
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewsItem__923776713 =
+  {
+    date : Timestamp__301639476;
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    id : Id__389469852;
+    isPublished : Bool;
+    titleEn : Text;
+    titleHi : Text;
+    titlePa : Text
+  };
+type NewsItem__992007285 = NewsItem__923776713;
+type Notice__1061559432 = Notice__782823010;
+type Notice__782823010 =
+  {
+    var canvasSize : Text;
+    var contentEn : Text;
+    var contentHi : Text;
+    var contentPa : Text;
+    var createdAt : Text;
+    var fontColor : ?Text;
+    var fontFamily : Text;
+    var fontSize : ?Text;
+    var id : Nat;
+    var imageUrl : ?Text;
+    var isBold : ?Bool;
+    var isEnabled : Bool;
+    var isItalic : ?Bool;
+    var isUnderline : ?Bool;
+    var textAlign : Text;
+    var titleEn : Text;
+    var titleHi : Text;
+    var titlePa : Text;
+    var updatedAt : Text
+  };
+type NssInfo__386486707 =
+  {
+    descriptionEn : Text;
+    descriptionHi : Text;
+    descriptionPa : Text;
+    photo1Url : Text;
+    photo2Url : Text
+  };
+type NssInfo__937713092 = NssInfo__386486707;
+type OldNotice__304313661 =
+  {
+    var contentEn : Text;
+    var contentHi : Text;
+    var contentPa : Text;
+    var createdAt : Text;
+    var fontColor : ?Text;
+    var fontSize : ?Text;
+    var id : Nat;
+    var isBold : ?Bool;
+    var isEnabled : Bool;
+    var isItalic : ?Bool;
+    var isUnderline : ?Bool;
+    var titleEn : Text;
+    var titleHi : Text;
+    var titlePa : Text;
+    var updatedAt : Text
+  };
+type PrincipalMessage__618178700 =
+  {
+    designationEn : Text;
+    designationHi : Text;
+    designationPa : Text;
+    messageEn : Text;
+    messageHi : Text;
+    messagePa : Text;
+    nameEn : Text;
+    nameHi : Text;
+    namePa : Text;
+    photoUrl : Text
+  };
+type PrincipalMessage__853841751 = PrincipalMessage__618178700;
+type QuickLinkOrder__415461267 = QuickLinkOrder__928326481;
+type QuickLinkOrder__928326481 =
+  {enabled : Bool; id : Text; order : Nat; tabLabel : Text};
+type SafetyDocument__161575495 =
+  {
+    enabled : Bool;
+    id : Nat;
+    order : Nat;
+    titleEn : Text;
+    titleHi : Text;
+    titlePa : Text;
+    url : Text;
+    year : ?Text
+  };
+type SafetyDocument__249496064 = SafetyDocument__161575495;
+type SchoolInfo__122701890 = SchoolInfo__652768113;
+type SchoolInfo__652768113 =
+  {
+    aboutText : Text;
+    achievementsEn : Text;
+    achievementsHi : Text;
+    achievementsPa : Text;
+    address : Text;
+    email : Text;
+    missionEn : Text;
+    missionHi : Text;
+    missionPa : Text;
+    name : Text;
+    phone : Text;
+    taglineEn : Text;
+    taglineHi : Text;
+    taglinePa : Text;
+    visionEn : Text;
+    visionHi : Text;
+    visionPa : Text
+  };
+type SocialMediaLink__256751125 = SocialMediaLink__477885784;
+type SocialMediaLink__477885784 =
+  {displayName : Text; platform : Text; url : Text};
+type StaffMember__435832009 = StaffMember__480013241;
+type StaffMember__480013241 =
+  {
+    designationEn : Text;
+    designationHi : Text;
+    designationPa : Text;
+    id : Id__389469852;
+    nameEn : Text;
+    nameHi : Text;
+    namePa : Text;
+    order : Nat;
+    photoUrl : Text;
+    subjectEn : Text;
+    subjectHi : Text;
+    subjectPa : Text
+  };
+type Timestamp__301639476 = Text;
+actor ({
+  stable adminCredentials :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Credentials__937896177]];
+      var elementIndex : Nat__490723111
+    };
+  stable albums :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?GalleryAlbum__459568840]];
+      var elementIndex : Nat__490723111
+    };
+  stable albumsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable alumniCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable alumniRecords :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?AlumniRecord__714332944]];
+      var elementIndex : Nat__490723111
+    };
+  stable cbseCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable cbseLinks :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?CbseLink__128499309]];
+      var elementIndex : Nat__490723111
+    };
+  stable clubs :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Club__520126287]];
+      var elementIndex : Nat__490723111
+    };
+  stable clubsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable clusterCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable clusterSchools :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ClusterSchool__855558357]];
+      var elementIndex : Nat__490723111
+    };
+  stable disclosureDocs :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?DisclosureDoc__264709773]];
+      var elementIndex : Nat__490723111
+    };
+  stable elibraryCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable elibraryPortal :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ELibraryPortal__91442179]];
+      var elementIndex : Nat__490723111
+    };
+  stable elibraryResources :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ELibraryResource__691184855]];
+      var elementIndex : Nat__490723111
+    };
+  stable enrolmentEntries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?EnrolmentEntry__352322046]];
+      var elementIndex : Nat__490723111
+    };
+  stable events :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Event__117699331]];
+      var elementIndex : Nat__490723111
+    };
+  stable eventsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable feeEntries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?FeeEntry__949710493]];
+      var elementIndex : Nat__490723111
+    };
+  stable guideStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?GuideInfo__712411059]];
+      var elementIndex : Nat__490723111
+    };
+  stable highlights :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Highlight__232205045]];
+      var elementIndex : Nat__490723111
+    };
+  stable homeworkCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable homeworkItems :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?HomeworkItem__486595165]];
+      var elementIndex : Nat__490723111
+    };
+  stable magazineCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable magazineVolumes :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?MagazineVolume__481008050]];
+      var elementIndex : Nat__490723111
+    };
+  stable miscStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?MiscellaneousInfo__946827290]];
+      var elementIndex : Nat__490723111
+    };
+  stable newsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable newsItems :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?NewsItem__992007285]];
+      var elementIndex : Nat__490723111
+    };
+  in noticeStore : List__415060402<OldNotice__304313661>;
+  stable nssStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?NssInfo__937713092]];
+      var elementIndex : Nat__490723111
+    };
+  stable photos :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?GalleryPhoto__613292601]];
+      var elementIndex : Nat__490723111
+    };
+  stable photosCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable principalMessageStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?PrincipalMessage__853841751]];
+      var elementIndex : Nat__490723111
+    };
+  stable quickLinkOrders :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?QuickLinkOrder__415461267]];
+      var elementIndex : Nat__490723111
+    };
+  stable safetyCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable safetyDocs :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?SafetyDocument__249496064]];
+      var elementIndex : Nat__490723111
+    };
+  stable schoolInfoStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?SchoolInfo__122701890]];
+      var elementIndex : Nat__490723111
+    };
+  stable socialMediaLinks :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?SocialMediaLink__256751125]];
+      var elementIndex : Nat__490723111
+    };
+  stable staffCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable staffMembers :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?StaffMember__435832009]];
+      var elementIndex : Nat__490723111
+    };
+  stable visitorCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    }
+}, {
+  stable adminCredentials :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Credentials__937896177]];
+      var elementIndex : Nat__490723111
+    };
+  stable albums :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?GalleryAlbum__459568840]];
+      var elementIndex : Nat__490723111
+    };
+  stable albumsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable alumniCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable alumniRecords :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?AlumniRecord__714332944]];
+      var elementIndex : Nat__490723111
+    };
+  stable cbseCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable cbseLinks :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?CbseLink__128499309]];
+      var elementIndex : Nat__490723111
+    };
+  stable clubs :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Club__520126287]];
+      var elementIndex : Nat__490723111
+    };
+  stable clubsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable clusterCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable clusterSchools :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ClusterSchool__855558357]];
+      var elementIndex : Nat__490723111
+    };
+  stable disclosureDocs :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?DisclosureDoc__264709773]];
+      var elementIndex : Nat__490723111
+    };
+  stable elibraryCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable elibraryPortal :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ELibraryPortal__91442179]];
+      var elementIndex : Nat__490723111
+    };
+  stable elibraryResources :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ELibraryResource__691184855]];
+      var elementIndex : Nat__490723111
+    };
+  stable enrolmentEntries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?EnrolmentEntry__352322046]];
+      var elementIndex : Nat__490723111
+    };
+  stable events :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Event__117699331]];
+      var elementIndex : Nat__490723111
+    };
+  stable eventsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable feeEntries :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?FeeEntry__949710493]];
+      var elementIndex : Nat__490723111
+    };
+  stable guideStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?GuideInfo__712411059]];
+      var elementIndex : Nat__490723111
+    };
+  stable highlights :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Highlight__232205045]];
+      var elementIndex : Nat__490723111
+    };
+  stable homeworkCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable homeworkItems :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?HomeworkItem__486595165]];
+      var elementIndex : Nat__490723111
+    };
+  stable magazineCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable magazineVolumes :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?MagazineVolume__481008050]];
+      var elementIndex : Nat__490723111
+    };
+  stable miscStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?MiscellaneousInfo__946827290]];
+      var elementIndex : Nat__490723111
+    };
+  stable newsCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable newsItems :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?NewsItem__992007285]];
+      var elementIndex : Nat__490723111
+    };
+  stable noticeStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Notice__1061559432]];
+      var elementIndex : Nat__490723111
+    };
+  stable nssStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?NssInfo__937713092]];
+      var elementIndex : Nat__490723111
+    };
+  stable photos :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?GalleryPhoto__613292601]];
+      var elementIndex : Nat__490723111
+    };
+  stable photosCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable principalMessageStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?PrincipalMessage__853841751]];
+      var elementIndex : Nat__490723111
+    };
+  stable quickLinkOrders :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?QuickLinkOrder__415461267]];
+      var elementIndex : Nat__490723111
+    };
+  stable safetyCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable safetyDocs :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?SafetyDocument__249496064]];
+      var elementIndex : Nat__490723111
+    };
+  stable schoolInfoStore :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?SchoolInfo__122701890]];
+      var elementIndex : Nat__490723111
+    };
+  stable socialMediaLinks :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?SocialMediaLink__256751125]];
+      var elementIndex : Nat__490723111
+    };
+  stable staffCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    };
+  stable staffMembers :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?StaffMember__435832009]];
+      var elementIndex : Nat__490723111
+    };
+  stable visitorCounter :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Nat]];
+      var elementIndex : Nat__490723111
+    }
+}) ;
